@@ -1,0 +1,16 @@
+# Virtual environment & Python cache
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Ultralytics caches & downloaded base weights
+*.cache
+yolo11n.pt
+
+# Local tools
+labelImg.exe
+
+# Prediction outputs
+runs/detect/predict*/
